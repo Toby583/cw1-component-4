@@ -919,7 +919,7 @@ GameObject:
   - component: {fileID: 2141253973}
   - component: {fileID: 2141253977}
   m_Layer: 5
-  m_Name: Canvas
+  m_Name: DialogueCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1026,7 +1026,7 @@ MonoBehaviour:
   ui: {fileID: 1146875797}
   respond: {fileID: 1858394525}
   lines:
-  - Can you help me find this fish?
+  - Can you help me find my fish?
   textSpeed: 0.1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
